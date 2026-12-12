@@ -66,6 +66,7 @@ This list collects papers studying **memory and long-context problems** in LLMs,
 | [What Works for 'Lost-in-the-Middle' in LLMs? A Study on GM-Extract and Mitigations](https://arxiv.org/abs/2511.13900) | 2025 | Empirical comparison of mitigation strategies. |
 | [Reasoning on Multiple Needles in a Haystack](https://arxiv.org/abs/2504.04150) | 2025 | Extends NIAH to multi-fact retrieval + reasoning. |
 | [DENIAHL: In-Context Features Influence LLM Needle-In-A-Haystack Abilities](https://arxiv.org/abs/2411.19360) | 2024 | Analyzes which in-context features affect NIAH retrieval. |
+| [Chunks as Arms: Multi-Armed Bandit-Guided Sampling for Long-Context LLM Preference Optimization](https://arxiv.org/abs/2508.13993) | 2026 | Bandit-guided chunk sampling to generate informative, diverse responses for long-context DPO (ACL 2026 Oral). |
 
 ### Parametric vs. Memory
 
